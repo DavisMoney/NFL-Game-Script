@@ -1,0 +1,42 @@
+{
+  "name": "nfl-game-script",
+  "version": "1.0.0",
+  "description": "Generates vertical recap videos for NFL games from ESPN data",
+  "repository": {},
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@inquirer/prompts": "^8.5.2",
+    "@remotion/bundler": "^4.0.504",
+    "@remotion/cli": "4.0.504",
+    "@remotion/google-fonts": "^4.0.504",
+    "@remotion/renderer": "^4.0.504",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.504",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@remotion/eslint-config-flat": "4.0.504",
+    "@types/node": "^22.10.5",
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "eslint": "9.19.0",
+    "prettier": "3.8.1",
+    "tsx": "^4.19.2",
+    "typescript": "5.9.3",
+    "vitest": "^3.0.4"
+  },
+  "scripts": {
+    "dev": "remotion studio",
+    "build": "remotion bundle",
+    "upgrade": "remotion upgrade",
+    "lint": "eslint src && tsc",
+    "test": "vitest run",
+    "recap": "tsx src/cli.ts"
+  },
+  "sideEffects": [
+    "*.css"
+  ]
+}
